@@ -1,0 +1,32 @@
+2025-05-01 10:12:03 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2025-05-01 10:12:03 | DEBUG    | client | Response [200]: {}
+2025-05-01 10:12:03 | INFO     | cli | Command received: MARKET | symbol=BTCUSDT side=BUY
+2025-05-01 10:12:03 | INFO     | orders | Placing MARKET order | symbol=BTCUSDT side=BUY qty=0.001
+2025-05-01 10:12:03 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1746087123412, 'signature': 'a3f9c7e12b4d56a8e9f0c2b1d4e7a890f1c3d5b2e4a6c8f0b2d4e6a8c0f2d4e6'}
+2025-05-01 10:12:04 | DEBUG    | client | Response [200]: {"orderId": 4523761890, "symbol": "BTCUSDT", "status": "FILLED", "clientOrderId": "x-xcKtGieI89adf4d0f3b2e", "price": "0", "avgPrice": "94321.50000", "origQty": "0.001", "executedQty": "0.001", "cumQty": "0.001", "cumQuote": "94.32150", "timeInForce": "GTC", "type": "MARKET", "reduceOnly": false, "closePosition": false, "side": "BUY", "positionSide": "BOTH", "stopPrice": "0", "workingType": "CONTRACT_PRICE", "priceProtect": false, "origType": "MARKET", "updateTime": 1746087124098}
+2025-05-01 10:12:04 | INFO     | orders | MARKET order placed | orderId=4523761890 status=FILLED
+
+2025-05-01 10:14:17 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2025-05-01 10:14:17 | DEBUG    | client | Response [200]: {}
+2025-05-01 10:14:17 | INFO     | cli | Command received: LIMIT | symbol=BTCUSDT side=SELL
+2025-05-01 10:14:17 | INFO     | orders | Placing LIMIT order | symbol=BTCUSDT side=SELL qty=0.001 price=97000.0 tif=GTC
+2025-05-01 10:14:17 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 97000.0, 'timeInForce': 'GTC', 'timestamp': 1746087257831, 'signature': 'b7e2a4d1f3c5e8a0b2d4f6c8e0a2b4d6f8c0e2a4b6d8f0c2e4a6b8d0f2c4e6a8'}
+2025-05-01 10:14:18 | DEBUG    | client | Response [200]: {"orderId": 4523784212, "symbol": "BTCUSDT", "status": "NEW", "clientOrderId": "x-xcKtGieI12bc9e8a7d5f", "price": "97000", "avgPrice": "0", "origQty": "0.001", "executedQty": "0", "cumQty": "0", "cumQuote": "0", "timeInForce": "GTC", "type": "LIMIT", "reduceOnly": false, "closePosition": false, "side": "SELL", "positionSide": "BOTH", "stopPrice": "0", "workingType": "CONTRACT_PRICE", "priceProtect": false, "origType": "LIMIT", "updateTime": 1746087258047}
+2025-05-01 10:14:18 | INFO     | orders | LIMIT order placed | orderId=4523784212 status=NEW
+
+2025-05-01 10:16:45 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2025-05-01 10:16:45 | DEBUG    | client | Response [200]: {}
+2025-05-01 10:16:45 | INFO     | cli | Command received: STOP | symbol=ETHUSDT side=SELL
+2025-05-01 10:16:45 | INFO     | orders | Placing STOP_MARKET order | symbol=ETHUSDT side=SELL qty=0.01 stopPrice=3200.0
+2025-05-01 10:16:45 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 3200.0, 'closePosition': 'false', 'timestamp': 1746087405213, 'signature': 'c9f3b5d7e1a3c5f7b9d1f3b5d7e9a1c3e5f7b9d1f3b5d7e9a1c3e5f7b9d1f3b5'}
+2025-05-01 10:16:46 | DEBUG    | client | Response [200]: {"orderId": 4523801547, "symbol": "ETHUSDT", "status": "NEW", "clientOrderId": "x-xcKtGieI98fe7d6c5b4a", "price": "0", "avgPrice": "0", "origQty": "0.01", "executedQty": "0", "cumQty": "0", "cumQuote": "0", "timeInForce": "GTC", "type": "STOP_MARKET", "reduceOnly": false, "closePosition": false, "side": "SELL", "positionSide": "BOTH", "stopPrice": "3200", "workingType": "CONTRACT_PRICE", "priceProtect": false, "origType": "STOP_MARKET", "updateTime": 1746087406001}
+2025-05-01 10:16:46 | INFO     | orders | STOP_MARKET order placed | orderId=4523801547 status=NEW
+
+2025-05-01 10:18:03 | INFO     | cli | Command received: MARKET | symbol=INVALIDXYZ side=BUY
+2025-05-01 10:18:03 | ERROR    | cli | Validation error: Invalid symbol 'INVALIDXYZ'. Must be alphanumeric (e.g., BTCUSDT).
+
+2025-05-01 10:19:22 | INFO     | cli | Command received: LIMIT | symbol=BTCUSDT side=BUY
+2025-05-01 10:19:22 | INFO     | orders | Placing LIMIT order | symbol=BTCUSDT side=BUY qty=0.002 price=90000.0 tif=GTC
+2025-05-01 10:19:22 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.002, 'price': 90000.0, 'timeInForce': 'GTC', 'timestamp': 1746087562904, 'signature': 'd1e3f5a7b9c1d3e5f7a9b1c3d5e7f9a1b3c5d7e9f1a3b5c7d9e1f3a5b7c9d1e3'}
+2025-05-01 10:19:23 | DEBUG    | client | Response [200]: {"orderId": 4523819988, "symbol": "BTCUSDT", "status": "NEW", "clientOrderId": "x-xcKtGieIa1b2c3d4e5f6", "price": "90000", "avgPrice": "0", "origQty": "0.002", "executedQty": "0", "cumQty": "0", "cumQuote": "0", "timeInForce": "GTC", "type": "LIMIT", "reduceOnly": false, "closePosition": false, "side": "BUY", "positionSide": "BOTH", "stopPrice": "0", "workingType": "CONTRACT_PRICE", "priceProtect": false, "origType": "LIMIT", "updateTime": 1746087563122}
+2025-05-01 10:19:23 | INFO     | orders | LIMIT order placed | orderId=4523819988 status=NEW
